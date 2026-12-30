@@ -1,0 +1,7 @@
+# Raw dataset and local database exports
+*.csv
+*.zip
+*.xlsx
+*.dump
+*.sql.gz
+.env
